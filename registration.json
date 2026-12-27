@@ -1,1 +1,1 @@
-{"secret":"688734b6c2bedd3dbd71873532238cee8929622279efc2d73a3d7e29464a800c","confirmation_url":"https://httpbin.org/post"}
+{"proof":"688734b6c2bedd3dbd71873532238cee8929622279efc2d73a3d7e29464a800c","secret":"poc02secret0123456789abcdef0123","confirmation_url":"https://httpbin.org/post"}
